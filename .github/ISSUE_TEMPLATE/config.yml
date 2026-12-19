@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Demo no navegador
+    url: https://huggingface.co/spaces/BRaia-Startup/BRaia-demo
+    about: Teste o BRaia sem instalar nada.
+  - name: Atendente pronto para o n8n
+    url: https://braia.ia.br
+    about: Produto pago da startup BRaia (dúvidas comerciais por lá).

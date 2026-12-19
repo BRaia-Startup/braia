@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "Se usar o BRaia em pesquisa ou num projeto, cite assim."
+title: "BRaia: modelos abertos de atendimento ao cliente em português do Brasil"
+type: software
+authors:
+  - name: "BRaia"
+    website: "https://braia.ia.br"
+repository-code: "https://github.com/BRaia-Startup/braia"
+url: "https://huggingface.co/BRaia-Startup"
+license: Apache-2.0
+version: "v9"
+date-released: "2026-12-14"
+keywords:
+  - portuguese
+  - brazilian-portuguese
+  - customer-service
+  - llm
+  - function-calling
+  - gguf
